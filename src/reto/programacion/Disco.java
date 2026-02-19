@@ -76,5 +76,10 @@ public class Disco {
         this.formato = formato;
     }
 
+    @Override
+    public String toString() {
+        return "Disco{" + "titulo=" + titulo + ", autor=" + autor + ", discografica=" + discografica + ", precio=" + precio + ", genero=" + genero + ", numCanciones=" + numCanciones + ", formato=" + formato + '}';
+    }
+
     
 }
